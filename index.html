@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Reynaldi Boydos Sinaga</title>
+  <meta name="description" content="Landing page Portofolio saya">
+
+  <!-- Open Graph meta tags (bonus) -->
+  <meta property="og:title" content="Portofolio Reynaldi">
+  <meta property="og:description" content="Berisi Data Diri dari Reynaldi Sinaga">
+  <meta property="og:type" content="website">
+
+</head>
+<body>
+
+  <header>
+    <p>Selamat Datang di Web Portofolio Saya.</p>
+    <nav>
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#Riwayat">Riwayat Pendidikan</a></li>
+        <li><a href="#kontak">kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section >
+      <h1 id="hero-heading">Tentang Saya</h1>
+      <p>Nama Saya Reynaldi Boydos Sinaga, saya adalah Mahasiswa Ilmu Komputer di Universitas Negeri Medan Angkatan tahun 2025. Saya berharap bisa menjadi Developer yang andal.</p>
+    </section>
+
+    <section id="tentang" >
+      <h2 id="tentang-heading">Tentang saya</h2>
+
+      <figure>
+        <img src="Profil.jpeg"
+             alt="Foto Pribadi saya" width="200">
+        <figcaption>Foto Profil</figcaption>
+      </figure>
+
+      <p>Saya tertarik dengan pemrograman dikarenakan pada waktu saya kecil, saya sudah sering menggunakan komputer dan ingin mengetahui bagaimana hal tersebut bisa bekerja.</p>
+      
+      <ul>
+        <li>Nama lengkap   : Reynaldi Boydos Sinaga</li>
+        <li>Tanggal Lahir  : 17 Februari 2007</li>
+        <li>Tempat Tinggal : Laut Dendang, Tembung, Deli Serdang</li>
+        <li>Hobi           : Mendengarkan Musik</li>
+         
+          <li><label for="warna">Warna favorit saya</label>
+          <input type="color" id="warna" name="warna" value="#000000"></li>
+    
+      </ul>
+    </section>
+
+    <section id="Riwayat">
+      <h2>Riwayat Pendidikan</h2>
+
+      <article>
+        <h3>SMK Negeri 1 Parbuluan</h3>
+        <i><p><time datetime="2022">2022</time></p></i>
+        <p>Teknik Komputer dan Jaringan</p>
+        <p>Saya menempuh Pendidikan Sekolah Menengah Kejuruan pada SMK Negeri 1 Parbuluan dengan jurusan Teknik Komputer dan Jaringan. Dimana fokus dari Jurusan ini adalah mempelajari dan menjadi ahli dalam pengkonfigurasian Jaringan baik LAN maupun WLAN  </p>
+      </article>
+<article>
+        <h3>Universitas Negeri Medan</h3>
+        <p><time datetime="2025">2025</time></p>
+        <p>Prodi S1 Ilmu Komputer</p>
+        <p>Saya menempuh perguruan tinggi di Universitas Negeri Medan dengan Prodi Ilmu Komputer. Fokus pada Pemrograman Aplikasi dan website. </p>
+       </article>
+   
+    </section>
+
+    <section id="kontak">
+      <h2>Kirim pesan</h2>
+
+      <form action="#" method="post">
+        <div>
+          <label for="nama">Nama lengkap</label><br>
+          <input type="text" id="nama" name="nama" required minlength="3" placeholder="Nama Anda">
+        </div>
+
+        <div>
+          <label for="email">Alamat email</label><br>
+          <input type="email" id="email" name="email" required placeholder="nama@email.com">
+        </div>
+
+        <div>
+          <label for="tanggal">Tanggal Janji Temu</label><br>
+          <input type="date" id="tanggal" name="tanggal">
+        </div>
+
+       
+
+        <div>
+          <label for="urgensi">Tingkat urgensi</label><br>
+          <input type="range" id="urgensi" name="urgensi" min="1" max="5" value="3">
+        </div>
+
+        <div>
+          <label for="pesan">Pesan</label><br>
+          <textarea id="pesan" name="pesan" rows="4" required minlength="10" placeholder="Tulis pesan Anda di sini..."></textarea>
+        </div>
+
+        <button type="submit">Kirim pesan</button>
+      </form>
+    </section>
+
+    <aside >
+      <h3>Informasi</h3>
+      <p>Jika dalam dua hari belum mendapatkan balasan, silahkan kirim pesan kembali</p>
+      
+    </aside>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Reynaldi Boydos Sinaga</p>
+    <p>email : reynaldisinaga1098@gmail.com</p>
+  </footer>
+
+</body>
+</html>
